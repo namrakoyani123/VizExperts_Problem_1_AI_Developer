@@ -1,0 +1,232 @@
+
+================================================================================================
+Real : ../AI_sample_CAD/BG_00.png
+CAD  : ../AI_sample_CAD/FG_00.png
+Mask : ../AI_sample_CAD/Mask_00_00.bmp
+JSON : ../AI_sample_CAD/0000.json
+================================================================================================
+  # Part name                                  Status                score  edge  chnc   sig   rel    bg  peer  offset(px)
+--------------------------------------------------------------------------------------------------------------------------
+  1 side_cover                                 NOT_VISIBLE_IN_CAD  
+  2 box                                        PRESENT                1.00  0.86  0.46  0.74  1.00  0.98  0.00         0.0
+  3 slanted_plate                              NOT_VISIBLE_IN_CAD  
+  4 small_washer_2                             NOT_VISIBLE_IN_CAD  
+  5 small_washer_1                             NOT_VISIBLE_IN_CAD  
+  6 large_washer_5                             PRESENT                0.74  0.92  0.44  0.86  0.97  0.27  0.27        10.8
+  7 large_washer_4                             PRESENT                0.84  0.86  0.41  0.76  0.86  0.39  0.80        18.1
+  8 large_washer_3                             PRESENT                1.00  0.91  0.45  0.83  0.94  0.71  0.78        13.4
+  9 large_washer_2                             PRESENT                0.90  0.94  0.45  0.88  1.00  0.47  0.27         6.0
+ 10 large_washer_1                             PRESENT                0.89  0.86  0.43  0.76  0.86  0.46  0.59         6.3
+ 11 M10_nuts_5                                 NOT_VISIBLE_IN_CAD  
+ 12 M10_nuts_4                                 NOT_VISIBLE_IN_CAD  
+ 13 M10_nuts_3                                 NOT_VISIBLE_IN_CAD  
+ 14 M10_nuts_2                                 NOT_VISIBLE_IN_CAD  
+ 15 M10_nuts_1                                 NOT_VISIBLE_IN_CAD  
+ 16 M8_nuts_3                                  PRESENT                0.88  0.77  0.49  0.55  1.00  0.45  0.00        10.0
+ 17 M8_nuts_6                                  NOT_VISIBLE_IN_CAD  
+ 18 M8_nuts_5                                  NOT_VISIBLE_IN_CAD  
+ 19 M8_nuts_4                                  NOT_VISIBLE_IN_CAD  
+ 20 M8_nuts_1                                  NOT_VISIBLE_IN_CAD  
+ 21 M8_nuts_2                                  NOT_VISIBLE_IN_CAD  
+ 22 hex nut style 1 gradeab_iso-7_BRep_1.019   PRESENT                1.00  0.92  0.50  0.83  1.00  0.63  0.56        26.0
+ 23 hex nut style 1 gradeab_iso-7_BRep_1.020   PRESENT                1.00  0.90  0.47  0.82  0.98  0.69  0.61        16.5
+ 24 hex nut style 1 gradeab_iso-7_BRep_1.021   PRESENT                1.00  0.86  0.46  0.73  0.88  0.71  0.90         8.2
+ 25 hex nut style 1 gradeab_iso-7_BRep_1.017   PRESENT                0.86  0.91  0.46  0.83  1.00  0.42  1.13        33.0
+ 26 hex nut style 1 gradeab_iso-7_BRep_1.018   PRESENT                1.00  0.89  0.52  0.78  0.94  0.66  0.44        11.3
+ 27 hex nut style 1 gradeab_iso-7_BRep_1.003   PRESENT                0.88  0.84  0.50  0.68  0.82  0.45  2.84        24.4
+ 28 hex nut style 1 gradeab_iso-7_BRep_1.004   NOT_VISIBLE_IN_CAD  
+ 29 hex nut style 1 gradeab_iso-7_BRep_1.001   NOT_VISIBLE_IN_CAD  
+ 30 hex nut style 1 gradeab_iso-7_BRep_1.002   NOT_VISIBLE_IN_CAD  
+ 31 hex nut style 1 gradeab_iso-7_BRep_1.027   NOT_VISIBLE_IN_CAD  
+ 32 hex nut style 1 gradeab_iso-7_BRep_1.028   PRESENT                0.84  0.89  0.42  0.81  0.97  0.39  5.67         8.0
+--------------------------------------------------------------------------------------------------------------------------
+PRESENT: 14   ABSENT: 0   NOT VISIBLE IN CAD VIEW (cannot verify): 18
+EXTRA objects in real image, not in CAD: 1
+   EXTRA-1: bbox(x,y,w,h, full res) = [1414, 502, 146, 64]  contrast dE = 48
+Saved: output/case1_BG_00_result.png, output/case1_BG_00_overlay.png, output/case1_BG_00_report.json
+
+================================================================================================
+Real : ../AI_sample_CAD/BG_00_TestImage.png
+CAD  : ../AI_sample_CAD/FG_00.png
+Mask : ../AI_sample_CAD/Mask_00_00.bmp
+JSON : ../AI_sample_CAD/0000.json
+================================================================================================
+  # Part name                                  Status                score  edge  chnc   sig   rel    bg  peer  offset(px)
+--------------------------------------------------------------------------------------------------------------------------
+  1 side_cover                                 NOT_VISIBLE_IN_CAD  
+  2 box                                        PRESENT                1.00  0.86  0.46  0.74  1.00  0.98  0.00         0.0
+  3 slanted_plate                              NOT_VISIBLE_IN_CAD  
+  4 small_washer_2                             NOT_VISIBLE_IN_CAD  
+  5 small_washer_1                             NOT_VISIBLE_IN_CAD  
+  6 large_washer_5                             PRESENT                0.74  0.92  0.44  0.86  0.97  0.27  0.34        10.8
+  7 large_washer_4                             PRESENT                0.84  0.86  0.41  0.76  0.86  0.39  0.81        18.1
+  8 large_washer_3                             PRESENT                1.00  0.91  0.45  0.83  0.94  0.71  0.79        13.4
+  9 large_washer_2                             PRESENT                0.90  0.94  0.45  0.88  1.00  0.47  0.34         6.0
+ 10 large_washer_1                             ABSENT                 0.00  0.26  0.17  0.10  0.12  0.00  1.98        44.3
+ 11 M10_nuts_5                                 NOT_VISIBLE_IN_CAD  
+ 12 M10_nuts_4                                 NOT_VISIBLE_IN_CAD  
+ 13 M10_nuts_3                                 NOT_VISIBLE_IN_CAD  
+ 14 M10_nuts_2                                 NOT_VISIBLE_IN_CAD  
+ 15 M10_nuts_1                                 NOT_VISIBLE_IN_CAD  
+ 16 M8_nuts_3                                  PRESENT                0.88  0.77  0.49  0.55  1.00  0.45  0.00        10.0
+ 17 M8_nuts_6                                  NOT_VISIBLE_IN_CAD  
+ 18 M8_nuts_5                                  NOT_VISIBLE_IN_CAD  
+ 19 M8_nuts_4                                  NOT_VISIBLE_IN_CAD  
+ 20 M8_nuts_1                                  NOT_VISIBLE_IN_CAD  
+ 21 M8_nuts_2                                  NOT_VISIBLE_IN_CAD  
+ 22 hex nut style 1 gradeab_iso-7_BRep_1.019   PRESENT                1.00  0.92  0.50  0.83  1.00  0.63  0.83        26.0
+ 23 hex nut style 1 gradeab_iso-7_BRep_1.020   PRESENT                1.00  0.90  0.47  0.82  0.98  0.69  0.96        16.5
+ 24 hex nut style 1 gradeab_iso-7_BRep_1.021   ABSENT                 0.00  0.29  0.13  0.18  0.22  0.00  1.18        33.3
+ 25 hex nut style 1 gradeab_iso-7_BRep_1.017   PRESENT                0.86  0.91  0.46  0.83  1.00  0.42  0.23        33.0
+ 26 hex nut style 1 gradeab_iso-7_BRep_1.018   PRESENT                1.00  0.89  0.52  0.78  0.94  0.66  0.83        11.3
+ 27 hex nut style 1 gradeab_iso-7_BRep_1.003   PRESENT                0.88  0.84  0.50  0.68  0.82  0.45  1.85        24.4
+ 28 hex nut style 1 gradeab_iso-7_BRep_1.004   NOT_VISIBLE_IN_CAD  
+ 29 hex nut style 1 gradeab_iso-7_BRep_1.001   NOT_VISIBLE_IN_CAD  
+ 30 hex nut style 1 gradeab_iso-7_BRep_1.002   NOT_VISIBLE_IN_CAD  
+ 31 hex nut style 1 gradeab_iso-7_BRep_1.027   NOT_VISIBLE_IN_CAD  
+ 32 hex nut style 1 gradeab_iso-7_BRep_1.028   PRESENT                0.84  0.89  0.42  0.81  0.97  0.39  4.14         8.0
+--------------------------------------------------------------------------------------------------------------------------
+PRESENT: 12   ABSENT: 2   NOT VISIBLE IN CAD VIEW (cannot verify): 18
+ABSENT parts: large_washer_1, hex nut style 1 gradeab_iso-7_BRep_1.021
+EXTRA objects in real image, not in CAD: 1
+   EXTRA-1: bbox(x,y,w,h, full res) = [1414, 502, 146, 64]  contrast dE = 48
+Saved: output/case1_BG_00_TestImage_result.png, output/case1_BG_00_TestImage_overlay.png, output/case1_BG_00_TestImage_report.json
+
+================================================================================================
+Real : ../AI_sample_CAD/BG_00_TestImage2.png
+CAD  : ../AI_sample_CAD/FG_00.png
+Mask : ../AI_sample_CAD/Mask_00_00.bmp
+JSON : ../AI_sample_CAD/0000.json
+================================================================================================
+  # Part name                                  Status                score  edge  chnc   sig   rel    bg  peer  offset(px)
+--------------------------------------------------------------------------------------------------------------------------
+  1 side_cover                                 NOT_VISIBLE_IN_CAD  
+  2 box                                        PRESENT                1.00  0.86  0.46  0.74  1.00  0.98  0.00         0.0
+  3 slanted_plate                              NOT_VISIBLE_IN_CAD  
+  4 small_washer_2                             NOT_VISIBLE_IN_CAD  
+  5 small_washer_1                             NOT_VISIBLE_IN_CAD  
+  6 large_washer_5                             PRESENT                0.74  0.92  0.44  0.86  0.97  0.27  0.31        10.8
+  7 large_washer_4                             PRESENT                0.84  0.86  0.41  0.76  0.86  0.39  0.78        18.1
+  8 large_washer_3                             PRESENT                1.00  0.91  0.45  0.83  0.94  0.71  0.79        13.4
+  9 large_washer_2                             PRESENT                0.90  0.94  0.45  0.88  1.00  0.47  0.31         6.0
+ 10 large_washer_1                             PRESENT                0.83  0.82  0.40  0.70  0.80  0.38  1.51        22.8
+ 11 M10_nuts_5                                 NOT_VISIBLE_IN_CAD  
+ 12 M10_nuts_4                                 NOT_VISIBLE_IN_CAD  
+ 13 M10_nuts_3                                 NOT_VISIBLE_IN_CAD  
+ 14 M10_nuts_2                                 NOT_VISIBLE_IN_CAD  
+ 15 M10_nuts_1                                 NOT_VISIBLE_IN_CAD  
+ 16 M8_nuts_3                                  PRESENT                0.88  0.77  0.49  0.55  1.00  0.45  0.00        10.0
+ 17 M8_nuts_6                                  NOT_VISIBLE_IN_CAD  
+ 18 M8_nuts_5                                  NOT_VISIBLE_IN_CAD  
+ 19 M8_nuts_4                                  NOT_VISIBLE_IN_CAD  
+ 20 M8_nuts_1                                  NOT_VISIBLE_IN_CAD  
+ 21 M8_nuts_2                                  NOT_VISIBLE_IN_CAD  
+ 22 hex nut style 1 gradeab_iso-7_BRep_1.019   PRESENT                1.00  0.92  0.50  0.83  1.00  0.63  0.48        26.0
+ 23 hex nut style 1 gradeab_iso-7_BRep_1.020   PRESENT                1.00  0.90  0.47  0.82  0.98  0.69  0.53        16.5
+ 24 hex nut style 1 gradeab_iso-7_BRep_1.021   PRESENT                1.00  0.88  0.45  0.78  0.94  0.74  1.26         2.8
+ 25 hex nut style 1 gradeab_iso-7_BRep_1.017   PRESENT                0.86  0.91  0.46  0.83  1.00  0.42  0.91        33.0
+ 26 hex nut style 1 gradeab_iso-7_BRep_1.018   PRESENT                1.00  0.89  0.52  0.78  0.94  0.66  0.38        11.3
+ 27 hex nut style 1 gradeab_iso-7_BRep_1.003   PRESENT                0.88  0.84  0.50  0.68  0.82  0.45  2.29        24.4
+ 28 hex nut style 1 gradeab_iso-7_BRep_1.004   NOT_VISIBLE_IN_CAD  
+ 29 hex nut style 1 gradeab_iso-7_BRep_1.001   NOT_VISIBLE_IN_CAD  
+ 30 hex nut style 1 gradeab_iso-7_BRep_1.002   NOT_VISIBLE_IN_CAD  
+ 31 hex nut style 1 gradeab_iso-7_BRep_1.027   NOT_VISIBLE_IN_CAD  
+ 32 hex nut style 1 gradeab_iso-7_BRep_1.028   PRESENT                0.84  0.89  0.42  0.81  0.97  0.39  4.58         8.0
+--------------------------------------------------------------------------------------------------------------------------
+PRESENT: 14   ABSENT: 0   NOT VISIBLE IN CAD VIEW (cannot verify): 18
+EXTRA objects in real image, not in CAD: 1
+   EXTRA-1: bbox(x,y,w,h, full res) = [1414, 502, 146, 64]  contrast dE = 48
+Saved: output/case1_BG_00_TestImage2_result.png, output/case1_BG_00_TestImage2_overlay.png, output/case1_BG_00_TestImage2_report.json
+
+================================================================================================
+Real : ../AI_sample_CAD/BG_00_TestImage3.png
+CAD  : ../AI_sample_CAD/FG_00.png
+Mask : ../AI_sample_CAD/Mask_00_00.bmp
+JSON : ../AI_sample_CAD/0000.json
+================================================================================================
+  # Part name                                  Status                score  edge  chnc   sig   rel    bg  peer  offset(px)
+--------------------------------------------------------------------------------------------------------------------------
+  1 side_cover                                 NOT_VISIBLE_IN_CAD  
+  2 box                                        PRESENT                1.00  0.86  0.46  0.74  1.00  0.98  0.00         0.0
+  3 slanted_plate                              NOT_VISIBLE_IN_CAD  
+  4 small_washer_2                             NOT_VISIBLE_IN_CAD  
+  5 small_washer_1                             NOT_VISIBLE_IN_CAD  
+  6 large_washer_5                             PRESENT                0.74  0.92  0.44  0.86  0.97  0.27  0.31        10.8
+  7 large_washer_4                             PRESENT                0.90  0.80  0.35  0.69  0.78  0.47  0.59        14.4
+  8 large_washer_3                             PRESENT                1.00  0.91  0.45  0.83  0.94  0.71  0.75        13.4
+  9 large_washer_2                             PRESENT                0.90  0.94  0.45  0.88  1.00  0.47  0.31         6.0
+ 10 large_washer_1                             PRESENT                0.89  0.86  0.43  0.76  0.86  0.46  0.58         6.3
+ 11 M10_nuts_5                                 NOT_VISIBLE_IN_CAD  
+ 12 M10_nuts_4                                 NOT_VISIBLE_IN_CAD  
+ 13 M10_nuts_3                                 NOT_VISIBLE_IN_CAD  
+ 14 M10_nuts_2                                 NOT_VISIBLE_IN_CAD  
+ 15 M10_nuts_1                                 NOT_VISIBLE_IN_CAD  
+ 16 M8_nuts_3                                  PRESENT                0.88  0.77  0.49  0.55  1.00  0.45  0.00        10.0
+ 17 M8_nuts_6                                  NOT_VISIBLE_IN_CAD  
+ 18 M8_nuts_5                                  NOT_VISIBLE_IN_CAD  
+ 19 M8_nuts_4                                  NOT_VISIBLE_IN_CAD  
+ 20 M8_nuts_1                                  NOT_VISIBLE_IN_CAD  
+ 21 M8_nuts_2                                  NOT_VISIBLE_IN_CAD  
+ 22 hex nut style 1 gradeab_iso-7_BRep_1.019   PRESENT                1.00  0.92  0.50  0.83  1.00  0.63  0.70        26.0
+ 23 hex nut style 1 gradeab_iso-7_BRep_1.020   PRESENT                1.00  0.90  0.47  0.82  0.98  0.69  0.89        16.5
+ 24 hex nut style 1 gradeab_iso-7_BRep_1.021   PRESENT                1.00  0.86  0.46  0.73  0.88  0.71  1.03         8.2
+ 25 hex nut style 1 gradeab_iso-7_BRep_1.017   ABSENT                 0.15  0.69  0.38  0.51  0.61  0.46  2.74        44.0
+ 26 hex nut style 1 gradeab_iso-7_BRep_1.018   PRESENT                1.00  0.89  0.52  0.78  0.94  0.66  0.72        11.3
+ 27 hex nut style 1 gradeab_iso-7_BRep_1.003   PRESENT                0.88  0.84  0.50  0.68  0.82  0.45  2.84        24.4
+ 28 hex nut style 1 gradeab_iso-7_BRep_1.004   NOT_VISIBLE_IN_CAD  
+ 29 hex nut style 1 gradeab_iso-7_BRep_1.001   NOT_VISIBLE_IN_CAD  
+ 30 hex nut style 1 gradeab_iso-7_BRep_1.002   NOT_VISIBLE_IN_CAD  
+ 31 hex nut style 1 gradeab_iso-7_BRep_1.027   NOT_VISIBLE_IN_CAD  
+ 32 hex nut style 1 gradeab_iso-7_BRep_1.028   PRESENT                0.84  0.89  0.42  0.81  0.97  0.39  5.67         8.0
+--------------------------------------------------------------------------------------------------------------------------
+PRESENT: 13   ABSENT: 1   NOT VISIBLE IN CAD VIEW (cannot verify): 18
+ABSENT parts: hex nut style 1 gradeab_iso-7_BRep_1.017
+EXTRA objects in real image, not in CAD: 1
+   EXTRA-1: bbox(x,y,w,h, full res) = [1414, 502, 146, 64]  contrast dE = 48
+Saved: output/case1_BG_00_TestImage3_result.png, output/case1_BG_00_TestImage3_overlay.png, output/case1_BG_00_TestImage3_report.json
+
+================================================================================================
+Real : ../AI_sample_CAD/TestCase2/BG_00.png
+CAD  : ../AI_sample_CAD/TestCase2/FG_00.png
+Mask : ../AI_sample_CAD/TestCase2/Mask_00_00.bmp
+JSON : ../AI_sample_CAD/TestCase2/0000.json
+================================================================================================
+  # Part name                                  Status                score  edge  chnc   sig   rel    bg  peer  offset(px)
+--------------------------------------------------------------------------------------------------------------------------
+  1 Side cover 2                               NOT_VISIBLE_IN_CAD  
+  2 Side cover-1                               PRESENT                0.65  0.99  0.08  0.98  1.00  0.06  0.00        31.0
+  3 Large_washer-2                             NOT_VISIBLE_IN_CAD  
+  4 Large_washer-3                             NOT_VISIBLE_IN_CAD  
+  5 Large_washer-4                             NOT_VISIBLE_IN_CAD  
+  6 Large_washer-5                             NOT_VISIBLE_IN_CAD  
+  7 Large_washer-1                             NOT_VISIBLE_IN_CAD  
+  8 Small_Washer_2                             NOT_VISIBLE_IN_CAD  
+  9 Small_Washer_1                             NOT_VISIBLE_IN_CAD  
+ 10 Nuts_M10_5                                 NOT_VISIBLE_IN_CAD  
+ 11 Nuts_M10_4                                 NOT_VISIBLE_IN_CAD  
+ 12 Nuts_M10_3                                 NOT_VISIBLE_IN_CAD  
+ 13 Nuts_M10_2                                 NOT_VISIBLE_IN_CAD  
+ 14 Nuts_M10_1                                 NOT_VISIBLE_IN_CAD  
+ 15 Bolts_M10_5                                PRESENT                1.00  0.92  0.53  0.83  1.00  0.98  0.00        20.1
+ 16 Bolts_M10_4                                NOT_VISIBLE_IN_CAD  
+ 17 Bolts_M10_3                                NOT_VISIBLE_IN_CAD  
+ 18 Bolts_M10_2                                NOT_VISIBLE_IN_CAD  
+ 19 Bolts_M10_1                                PRESENT                0.70  0.86  0.37  0.78  1.00  0.22  0.00        10.0
+ 20 Nuts_M8_6                                  NOT_VISIBLE_IN_CAD  
+ 21 Nuts_M8_5                                  NOT_VISIBLE_IN_CAD  
+ 22 Nuts_M8_4                                  NOT_VISIBLE_IN_CAD  
+ 23 Nuts_M8_3                                  NOT_VISIBLE_IN_CAD  
+ 24 Nuts_M8_2                                  NOT_VISIBLE_IN_CAD  
+ 25 Nuts_M8_1                                  NOT_VISIBLE_IN_CAD  
+ 26 Bolts_M8_6                                 NOT_VISIBLE_IN_CAD  
+ 27 Bolts_M8_5                                 NOT_VISIBLE_IN_CAD  
+ 28 Bolts_M8_4                                 PRESENT                0.73  0.87  0.47  0.76  0.88  0.26  0.77        32.6
+ 29 Bolts_M8_3                                 PRESENT                0.69  0.93  0.47  0.86  1.00  0.21  1.03        34.9
+ 30 Bolts_M8_2                                 ABSENT                 0.31  0.59  0.27  0.44  0.51  0.07  0.45        34.2
+ 31 Bolts_M8_1                                 ABSENT                 0.47  0.67  0.32  0.52  0.60  0.11  0.45        12.6
+ 32 Box                                        PRESENT                1.00  0.77  0.21  0.71  1.00  0.98  0.00         0.0
+--------------------------------------------------------------------------------------------------------------------------
+PRESENT: 6   ABSENT: 2   NOT VISIBLE IN CAD VIEW (cannot verify): 24
+ABSENT parts: Bolts_M8_2, Bolts_M8_1
+EXTRA objects in real image, not in CAD: 0
+Saved: output/case2_BG_00_result.png, output/case2_BG_00_overlay.png, output/case2_BG_00_report.json

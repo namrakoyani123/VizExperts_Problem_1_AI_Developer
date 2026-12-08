@@ -1,0 +1,468 @@
+{
+  "real": "../AI_sample_CAD/BG_00_TestImage2.png",
+  "cad": "../AI_sample_CAD/FG_00.png",
+  "mask": "../AI_sample_CAD/Mask_00_00.bmp",
+  "json": "../AI_sample_CAD/0000.json",
+  "global_offset_px": [
+    -2.0,
+    8.0
+  ],
+  "summary": {
+    "present": 14,
+    "absent": 0,
+    "not_visible_in_cad": 18,
+    "extra_not_in_cad": 1
+  },
+  "extra_objects": [
+    {
+      "area_px": 5292,
+      "mean_dE": 47.98004150390625,
+      "bbox_full_res": [
+        1414,
+        502,
+        146,
+        64
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "name": "side_cover",
+      "stencil": 1,
+      "kind": "side cover",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "box",
+      "stencil": 2,
+      "kind": "box",
+      "cad_pixels": 2672016,
+      "offset_px": [
+        0.0,
+        0.0
+      ],
+      "structure": 0.8596881959910914,
+      "chance": 0.4630663459982213,
+      "struct_sig": 0.7386794383939961,
+      "bg_frac": 0.9838116640821865,
+      "bg_dE": 67.11184692382812,
+      "peer_dev": 0.0,
+      "peer_dev_cad": 0.0,
+      "struct_rel": 1.0,
+      "score": 1.0,
+      "status": "PRESENT",
+      "offset_norm": 0.0
+    },
+    {
+      "name": "slanted_plate",
+      "stencil": 3,
+      "kind": "slanted plate",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "small_washer_2",
+      "stencil": 4,
+      "kind": "small washer",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "small_washer_1",
+      "stencil": 5,
+      "kind": "small washer",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "large_washer_5",
+      "stencil": 6,
+      "kind": "large washer",
+      "cad_pixels": 13920,
+      "offset_px": [
+        -4.0,
+        10.0
+      ],
+      "structure": 0.9212598425196851,
+      "chance": 0.4388511530398323,
+      "struct_sig": 0.8596804432427102,
+      "bg_frac": 0.2698787061994609,
+      "bg_dE": 12.0,
+      "peer_dev": 0.3076334550166659,
+      "peer_dev_cad": 0.16666666666666666,
+      "struct_rel": 0.9724751993551792,
+      "score": 0.7432389937106918,
+      "status": "PRESENT",
+      "offset_norm": 10.770329614269007
+    },
+    {
+      "name": "large_washer_4",
+      "stencil": 7,
+      "kind": "large washer",
+      "cad_pixels": 25140,
+      "offset_px": [
+        -18.0,
+        2.0
+      ],
+      "structure": 0.8573643410852713,
+      "chance": 0.4050213052253868,
+      "struct_sig": 0.7602676193829743,
+      "bg_frac": 0.3899907321594069,
+      "bg_dE": 10.198039054870605,
+      "peer_dev": 0.7837509496362866,
+      "peer_dev_cad": 0.5,
+      "struct_rel": 0.860018871586695,
+      "score": 0.8366594583462054,
+      "status": "PRESENT",
+      "offset_norm": 18.110770276274835
+    },
+    {
+      "name": "large_washer_3",
+      "stencil": 8,
+      "kind": "large washer",
+      "cad_pixels": 12452,
+      "offset_px": [
+        12.0,
+        6.0
+      ],
+      "structure": 0.9098360655737705,
+      "chance": 0.4547968160871387,
+      "struct_sig": 0.8346232430648458,
+      "bg_frac": 0.7053399923165579,
+      "bg_dE": 15.132745742797852,
+      "peer_dev": 0.7894736842105263,
+      "peer_dev_cad": 0.0,
+      "struct_rel": 0.9441303580484057,
+      "score": 1.0,
+      "status": "PRESENT",
+      "offset_norm": 13.416407864998739
+    },
+    {
+      "name": "large_washer_2",
+      "stencil": 9,
+      "kind": "large washer",
+      "cad_pixels": 17016,
+      "offset_px": [
+        0.0,
+        6.0
+      ],
+      "structure": 0.9366812227074236,
+      "chance": 0.4540886235072281,
+      "struct_sig": 0.8840127170469129,
+      "bg_frac": 0.4673852957435047,
+      "bg_dE": 10.24695110321045,
+      "peer_dev": 0.3076334550166659,
+      "peer_dev_cad": 0.0,
+      "struct_rel": 1.0,
+      "score": 0.8968552300227259,
+      "status": "PRESENT",
+      "offset_norm": 6.0
+    },
+    {
+      "name": "large_washer_1",
+      "stencil": 10,
+      "kind": "large washer",
+      "cad_pixels": 23212,
+      "offset_px": [
+        6.0,
+        -22.0
+      ],
+      "structure": 0.8229166666666666,
+      "chance": 0.4013635964783994,
+      "struct_sig": 0.7041888326677018,
+      "bg_frac": 0.3820877579643358,
+      "bg_dE": 5.099019527435303,
+      "peer_dev": 1.5094964998061928,
+      "peer_dev_cad": 0.0,
+      "struct_rel": 0.7965822426402175,
+      "score": 0.8305127006389279,
+      "status": "PRESENT",
+      "offset_norm": 22.80350850198276
+    },
+    {
+      "name": "M10_nuts_5",
+      "stencil": 11,
+      "kind": "m10 nuts",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "M10_nuts_4",
+      "stencil": 12,
+      "kind": "m10 nuts",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "M10_nuts_3",
+      "stencil": 13,
+      "kind": "m10 nuts",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "M10_nuts_2",
+      "stencil": 14,
+      "kind": "m10 nuts",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "M10_nuts_1",
+      "stencil": 15,
+      "kind": "m10 nuts",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "M8_nuts_3",
+      "stencil": 16,
+      "kind": "m8 nuts",
+      "cad_pixels": 6476,
+      "offset_px": [
+        6.0,
+        -8.0
+      ],
+      "structure": 0.7716049382716049,
+      "chance": 0.4931343283582089,
+      "struct_sig": 0.5493972574852041,
+      "bg_frac": 0.45129642606867554,
+      "bg_dE": 6.082762718200684,
+      "peer_dev": 0.0,
+      "peer_dev_cad": 0.0,
+      "struct_rel": 1.0,
+      "score": 0.884341664720081,
+      "status": "PRESENT",
+      "offset_norm": 10.0
+    },
+    {
+      "name": "M8_nuts_6",
+      "stencil": 17,
+      "kind": "m8 nuts",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "M8_nuts_5",
+      "stencil": 18,
+      "kind": "m8 nuts",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "M8_nuts_4",
+      "stencil": 19,
+      "kind": "m8 nuts",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "M8_nuts_1",
+      "stencil": 20,
+      "kind": "m8 nuts",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "M8_nuts_2",
+      "stencil": 21,
+      "kind": "m8 nuts",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "stencil": 22,
+      "kind": "hex nut style 1 gradeab iso 7 brep 1",
+      "cad_pixels": 20252,
+      "offset_px": [
+        26.0,
+        0.0
+      ],
+      "structure": 0.9152542372881356,
+      "chance": 0.5011502507979936,
+      "struct_sig": 0.8301176599819295,
+      "bg_frac": 0.6265568925480262,
+      "bg_dE": 20.124610900878906,
+      "peer_dev": 0.47955137987852486,
+      "peer_dev_cad": 0.5881285998473182,
+      "struct_rel": 1.0,
+      "score": 1.0,
+      "status": "PRESENT",
+      "offset_norm": 26.0
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "stencil": 23,
+      "kind": "hex nut style 1 gradeab iso 7 brep 1",
+      "cad_pixels": 24800,
+      "offset_px": [
+        -16.0,
+        4.0
+      ],
+      "structure": 0.9015151515151515,
+      "chance": 0.46662808641975306,
+      "struct_sig": 0.8153542659871773,
+      "bg_frac": 0.6866872005475702,
+      "bg_dE": 21.21320343017578,
+      "peer_dev": 0.5277584409481356,
+      "peer_dev_cad": 0.3142932008682594,
+      "struct_rel": 0.9822152994611949,
+      "score": 1.0,
+      "status": "PRESENT",
+      "offset_norm": 16.492422502470642
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "stencil": 24,
+      "kind": "hex nut style 1 gradeab iso 7 brep 1",
+      "cad_pixels": 30680,
+      "offset_px": [
+        -2.0,
+        -2.0
+      ],
+      "structure": 0.8811188811188811,
+      "chance": 0.4497489316239316,
+      "struct_sig": 0.7839511348302014,
+      "bg_frac": 0.7387114537444934,
+      "bg_dE": 27.312999725341797,
+      "peer_dev": 1.2616170838744862,
+      "peer_dev_cad": 0.15673936394589244,
+      "struct_rel": 0.9443855643876639,
+      "score": 1.0,
+      "status": "PRESENT",
+      "offset_norm": 2.8284271247461903
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "stencil": 25,
+      "kind": "hex nut style 1 gradeab iso 7 brep 1",
+      "cad_pixels": 31488,
+      "offset_px": [
+        -32.0,
+        8.0
+      ],
+      "structure": 0.9066666666666666,
+      "chance": 0.45537543723280216,
+      "struct_sig": 0.8286281234560676,
+      "bg_frac": 0.41570778699491573,
+      "bg_dE": 14.899664878845215,
+      "peer_dev": 0.9088265033798133,
+      "peer_dev_cad": 0.41482193570528214,
+      "struct_rel": 0.9982056320475168,
+      "score": 0.8566616121071566,
+      "status": "PRESENT",
+      "offset_norm": 32.984845004941285
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "stencil": 26,
+      "kind": "hex nut style 1 gradeab iso 7 brep 1",
+      "cad_pixels": 20100,
+      "offset_px": [
+        -8.0,
+        8.0
+      ],
+      "structure": 0.8934426229508197,
+      "chance": 0.5188383413461538,
+      "struct_sig": 0.7785414213025666,
+      "bg_frac": 0.6564820708678124,
+      "bg_dE": 22.203603744506836,
+      "peer_dev": 0.3779522743372631,
+      "peer_dev_cad": 0.43033564076671177,
+      "struct_rel": 0.9378687610615516,
+      "score": 1.0,
+      "status": "PRESENT",
+      "offset_norm": 11.313708498984761
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "stencil": 27,
+      "kind": "hex nut style 1 gradeab iso 7 brep 1",
+      "cad_pixels": 3100,
+      "offset_px": [
+        20.0,
+        -14.0
+      ],
+      "structure": 0.8391608391608392,
+      "chance": 0.49624398073836273,
+      "struct_sig": 0.6807201210718927,
+      "bg_frac": 0.4469820554649266,
+      "bg_dE": 3.640054941177368,
+      "peer_dev": 2.2939158711367647,
+      "peer_dev_cad": 5.710724177567314,
+      "struct_rel": 0.8200284777542391,
+      "score": 0.8809860431393873,
+      "status": "PRESENT",
+      "offset_norm": 24.413111231467404
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+      "stencil": 28,
+      "kind": "hex nut style 1 gradeab iso 7 brep 1",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+      "stencil": 29,
+      "kind": "hex nut style 1 gradeab iso 7 brep 1",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+      "stencil": 30,
+      "kind": "hex nut style 1 gradeab iso 7 brep 1",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+      "stencil": 31,
+      "kind": "hex nut style 1 gradeab iso 7 brep 1",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "stencil": 32,
+      "kind": "hex nut style 1 gradeab iso 7 brep 1",
+      "cad_pixels": 5488,
+      "offset_px": [
+        0.0,
+        8.0
+      ],
+      "structure": 0.8873239436619719,
+      "chance": 0.416636231583316,
+      "struct_sig": 0.8068511237099215,
+      "bg_frac": 0.3918918918918919,
+      "bg_dE": 13.03840446472168,
+      "peer_dev": 4.5812403341610715,
+      "peer_dev_cad": 6.361583443527396,
+      "struct_rel": 0.9719720018093405,
+      "score": 0.8381381381381381,
+      "status": "PRESENT",
+      "offset_norm": 8.0
+    }
+  ]
+}

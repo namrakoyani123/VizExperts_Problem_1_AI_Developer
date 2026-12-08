@@ -1,0 +1,379 @@
+{
+  "real": "../AI_sample_CAD/TestCase2/BG_00.png",
+  "cad": "../AI_sample_CAD/TestCase2/FG_00.png",
+  "mask": "../AI_sample_CAD/TestCase2/Mask_00_00.bmp",
+  "json": "../AI_sample_CAD/TestCase2/0000.json",
+  "global_offset_px": [
+    34.0,
+    6.0
+  ],
+  "summary": {
+    "present": 6,
+    "absent": 2,
+    "not_visible_in_cad": 24,
+    "extra_not_in_cad": 0
+  },
+  "extra_objects": [],
+  "parts": [
+    {
+      "name": "Side cover 2",
+      "stencil": 1,
+      "kind": "side cover",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Side cover-1",
+      "stencil": 2,
+      "kind": "side cover",
+      "cad_pixels": 543884,
+      "offset_px": [
+        -30.0,
+        8.0
+      ],
+      "structure": 0.986,
+      "chance": 0.07909356413647596,
+      "struct_sig": 0.984797586969981,
+      "bg_frac": 0.06378559162523528,
+      "bg_dE": 1.4142135381698608,
+      "peer_dev": 0.0,
+      "peer_dev_cad": 0.0,
+      "struct_rel": 1.0,
+      "score": 0.65,
+      "status": "PRESENT",
+      "offset_norm": 31.04834939252005
+    },
+    {
+      "name": "Large_washer-2",
+      "stencil": 3,
+      "kind": "large washer",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Large_washer-3",
+      "stencil": 4,
+      "kind": "large washer",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Large_washer-4",
+      "stencil": 5,
+      "kind": "large washer",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Large_washer-5",
+      "stencil": 6,
+      "kind": "large washer",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Large_washer-1",
+      "stencil": 7,
+      "kind": "large washer",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Small_Washer_2",
+      "stencil": 8,
+      "kind": "small washer",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Small_Washer_1",
+      "stencil": 9,
+      "kind": "small washer",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Nuts_M10_5",
+      "stencil": 10,
+      "kind": "nuts m10",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Nuts_M10_4",
+      "stencil": 11,
+      "kind": "nuts m10",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Nuts_M10_3",
+      "stencil": 12,
+      "kind": "nuts m10",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Nuts_M10_2",
+      "stencil": 13,
+      "kind": "nuts m10",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Nuts_M10_1",
+      "stencil": 14,
+      "kind": "nuts m10",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Bolts_M10_5",
+      "stencil": 15,
+      "kind": "bolts m10",
+      "cad_pixels": 4100,
+      "offset_px": [
+        -20.0,
+        -2.0
+      ],
+      "structure": 0.9205298013245033,
+      "chance": 0.5283498817966903,
+      "struct_sig": 0.8315060346465551,
+      "bg_frac": 0.9777777777777777,
+      "bg_dE": 32.526912689208984,
+      "peer_dev": 0.0,
+      "peer_dev_cad": 0.0,
+      "struct_rel": 1.0,
+      "score": 1.0,
+      "status": "PRESENT",
+      "offset_norm": 20.09975124224178
+    },
+    {
+      "name": "Bolts_M10_4",
+      "stencil": 16,
+      "kind": "bolts m10",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Bolts_M10_3",
+      "stencil": 17,
+      "kind": "bolts m10",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Bolts_M10_2",
+      "stencil": 18,
+      "kind": "bolts m10",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Bolts_M10_1",
+      "stencil": 19,
+      "kind": "bolts m10",
+      "cad_pixels": 4708,
+      "offset_px": [
+        0.0,
+        10.0
+      ],
+      "structure": 0.8588957055214724,
+      "chance": 0.37276608910891085,
+      "struct_sig": 0.7750372037792637,
+      "bg_frac": 0.2201005025125628,
+      "bg_dE": 8.062257766723633,
+      "peer_dev": 0.0,
+      "peer_dev_cad": 0.0,
+      "struct_rel": 1.0,
+      "score": 0.7045226130653266,
+      "status": "PRESENT",
+      "offset_norm": 10.0
+    },
+    {
+      "name": "Nuts_M8_6",
+      "stencil": 20,
+      "kind": "nuts m8",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Nuts_M8_5",
+      "stencil": 21,
+      "kind": "nuts m8",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Nuts_M8_4",
+      "stencil": 22,
+      "kind": "nuts m8",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Nuts_M8_3",
+      "stencil": 23,
+      "kind": "nuts m8",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Nuts_M8_2",
+      "stencil": 24,
+      "kind": "nuts m8",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Nuts_M8_1",
+      "stencil": 25,
+      "kind": "nuts m8",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Bolts_M8_6",
+      "stencil": 26,
+      "kind": "bolts m8",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Bolts_M8_5",
+      "stencil": 27,
+      "kind": "bolts m8",
+      "cad_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null
+    },
+    {
+      "name": "Bolts_M8_4",
+      "stencil": 28,
+      "kind": "bolts m8",
+      "cad_pixels": 11884,
+      "offset_px": [
+        -32.0,
+        6.0
+      ],
+      "structure": 0.8736263736263736,
+      "chance": 0.47175009626492104,
+      "struct_sig": 0.7607692391800158,
+      "bg_frac": 0.25705903923725704,
+      "bg_dE": 11.045360565185547,
+      "peer_dev": 0.7650231695803195,
+      "peer_dev_cad": 0.24743582521166121,
+      "struct_rel": 0.8836347130017745,
+      "score": 0.7332681416289777,
+      "status": "PRESENT",
+      "offset_norm": 32.55764119219941
+    },
+    {
+      "name": "Bolts_M8_3",
+      "stencil": 29,
+      "kind": "bolts m8",
+      "cad_pixels": 11560,
+      "offset_px": [
+        -34.0,
+        8.0
+      ],
+      "structure": 0.9265536723163842,
+      "chance": 0.4717822455322455,
+      "struct_sig": 0.8609544509581619,
+      "bg_frac": 0.20694864048338368,
+      "bg_dE": 12.041594505310059,
+      "peer_dev": 1.029654552306311,
+      "peer_dev_cad": 0.24743582521166121,
+      "struct_rel": 1.0,
+      "score": 0.6942933870426318,
+      "status": "PRESENT",
+      "offset_norm": 34.92849839314596
+    },
+    {
+      "name": "Bolts_M8_2",
+      "stencil": 30,
+      "kind": "bolts m8",
+      "cad_pixels": 12128,
+      "offset_px": [
+        -34.0,
+        -4.0
+      ],
+      "structure": 0.592391304347826,
+      "chance": 0.2681467289719626,
+      "struct_sig": 0.44304587847287435,
+      "bg_frac": 0.07225017972681524,
+      "bg_dE": 7.071067810058594,
+      "peer_dev": 0.44876372814178467,
+      "peer_dev_cad": 0.23361220547057124,
+      "struct_rel": 0.5145985109662952,
+      "score": 0.3056829489374054,
+      "status": "ABSENT",
+      "offset_norm": 34.23448553724738
+    },
+    {
+      "name": "Bolts_M8_1",
+      "stencil": 31,
+      "kind": "bolts m8",
+      "cad_pixels": 12332,
+      "offset_px": [
+        -12.0,
+        -4.0
+      ],
+      "structure": 0.6739130434782609,
+      "chance": 0.3209013637212778,
+      "struct_sig": 0.5198238678425157,
+      "bg_frac": 0.10801270737733851,
+      "bg_dE": 2.2360680103302,
+      "peer_dev": 0.4478948564045315,
+      "peer_dev_cad": 0.34992711884634836,
+      "struct_rel": 0.6037762709328005,
+      "score": 0.47129878887520105,
+      "status": "ABSENT",
+      "offset_norm": 12.649110640673518
+    },
+    {
+      "name": "Box",
+      "stencil": 32,
+      "kind": "box",
+      "cad_pixels": 1683408,
+      "offset_px": [
+        0.0,
+        0.0
+      ],
+      "structure": 0.771889400921659,
+      "chance": 0.21086021895438173,
+      "struct_sig": 0.710937650645248,
+      "bg_frac": 0.9771337800036528,
+      "bg_dE": 77.05193328857422,
+      "peer_dev": 0.0,
+      "peer_dev_cad": 0.0,
+      "struct_rel": 1.0,
+      "score": 1.0,
+      "status": "PRESENT",
+      "offset_norm": 0.0
+    }
+  ]
+}
